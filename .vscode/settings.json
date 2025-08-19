@@ -1,0 +1,8 @@
+{
+    "eslint.nodePath": "node_modules/eslint",
+    "eslint.workingDirectories": [
+        {
+            "pattern": "src/**/*.{js,jsx,ts,tsx}",
+        }
+    ]
+}
